@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M Car Service - บริการรถเช่าพร้อมคนขับขอนแก่น</title>
+    <meta name="description" content="M Car Service บริการรถเช่าพร้อมคนขับขอนแก่น-ทั่วไทย รถสะอาด ตรงเวลา ราคาเหมาเริ่มต้น 200 บาท">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --primary: #f59e0b; --dark: #0f172a; --light: #f1f5f9; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Kanit', sans-serif; }
+        body { background: var(--light); color: #333; line-height: 1.6; }
+        header { background: var(--dark); color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+        .hero { background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)), url('https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&q=80'); background-size: cover; background-position: center; color: white; padding: 80px 20px; text-align: center; }
+        .btn-call { background: #ef4444; color: white; padding: 10px 20px; border-radius: 50px; text-decoration: none; font-weight: bold; }
+        /* สไตล์ตารางราคา */
+        .table-container { max-width: 800px; margin: -40px auto 40px; background: white; padding: 20px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; min-width: 500px; }
+        th { background: var(--dark); color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #eee; }
+        .price { color: var(--primary); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">M Car Service</div>
+    <a href="tel:0800000000" class="btn-call">📞 โทรเลย</a>
+</header>
+
+<section class="hero">
+    <h1>M Car Service</h1>
+    <p>บริการรถเช่าพร้อมคนขับขอนแก่น ทั่วไทย รถใหม่ สะอาด ปลอดภัย</p>
+</section>
+
+<div class="table-container">
+    <h2 style="margin-bottom:15px;">📍 เส้นทางยอดนิยม</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>เส้นทาง</th>
+                <th>รถเก๋ง</th>
+                <th>รถตู้ VIP</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>สนามบินขอนแก่น</td><td class="price">300.-</td><td class="price">500.-</td></tr>
+            <tr><td>ขอนแก่น - อุดรธานี</td><td class="price">1,500.-</td><td class="price">2,200.-</td></tr>
+            <tr><td>ขอนแก่น - โคราช</td><td class="price">2,500.-</td><td class="price">3,500.-</td></tr>
+            <tr><td>ขอนแก่น - กรุงเทพฯ</td><td class="price">5,500.-</td><td class="price">7,500.-</td></tr>
+        </tbody>
+    </table>
+</div>
+
+<footer style="text-align: center; padding: 20px; color: #666;">
+    © 2026 M Car Service - บริการด้วยใจ ปลอดภัยทุกเส้นทาง
+</footer>
+
+</body>
+</html>
